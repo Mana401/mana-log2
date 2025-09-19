@@ -1,0 +1,242 @@
+// 変数
+$color-dark: #2c3e50;
+$color-light: #f5f6fa;
+$color-gray: #bdc3c7;
+$color-white: #ffffff;
+
+// コンテナー
+.timer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex-grow: 1;
+
+  &__subject {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    &-text {
+      text-align: left;
+      font-size: 14px;
+      color: $color-dark;
+    }
+
+    &-dropdown {
+      display: flex;
+      position: relative;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      background-color: $color-white;
+      border-radius: 8px;
+      border: solid 1px $color-gray
+    }
+
+    &-dropdown-icon {
+      transition: transform 0.3s;
+    }
+
+    &-dropdown-icon.rotated {
+      transform: rotate(180deg);
+    }
+
+    &-dropdown-icon img{
+        width: 20px;
+        height: auto;
+    }
+
+    &-dropdown-menu {
+      flex-direction: column;
+      gap: 10px;
+      position: absolute;
+      top: 150px;
+      left: 4%;
+      z-index: 10;
+      width: 100%;
+      max-width: 360px;
+      background-color: #E5E7EB;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-align: justify;
+      display: none;
+    }
+  }
+
+  &__goal {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+    font-size: 14px;
+
+    input[type="number"] {
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      width: 60px;
+    }
+  }
+
+  &__timer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 24px;
+    padding: 32px 80px;
+    border-radius: 24px;
+    background-color: #f4efef
+  }
+
+  &__buttons {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__study-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    margin: 20px auto 0;
+
+    &-text {
+      font-size: 14px;
+      color: $color-dark;
+    }
+
+    &-value {
+      font-size: 24px;
+      font-weight: bold;
+    }
+  }
+
+  &__time-item {
+    font-size: 16px;
+    color: $color-dark;
+    background-color: $color-light;
+    padding: 8px 12px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 360px;
+  }
+
+  &__time-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  &__time-list-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: $color-dark;
+    margin: 20px 0;
+  }
+
+  &__time-item {
+    font-size: 16px;
+    color: $color-dark;
+    background-color:#e7e7e7;
+    padding: 8px 12px;
+    border-radius: 8px;
+  }
+}
+
+// タイマー
+.p-timer {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: $color-white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  &__time {
+    font-size: 30px;
+    font-weight: bold;
+  }
+
+  &__label {
+    font-size: 12px;
+    color: $color-gray;
+  }
+}
+
+// ボタン
+.p-button-start {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 40px;
+  background-color: #e89dc9;
+  color: $color-white;
+  border-radius: 12px;
+}
+
+.p-button-start__icon img,
+.p-button-pause__icon img,
+.p-button-stop__icon img{
+    width: 24px;
+}
+
+.p-button-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.p-button-pause,
+.p-button-stop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 170px;
+  padding: 16px 24px;
+  background-color: $color-white;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.p-button-start,
+.p-button-pause,
+.p-button-stop {
+  transition: transform 0.1s, box-shadow 0.1s;
+  cursor: pointer;
+
+  &:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 16px #e89dc9, 0 2px 4px rgba(0,0,0,0.1);
+    filter: brightness(0.95);
+  }
+}
+
+// ナビゲーションバー
+.p-navbar {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  background-color: $color-dark;
+  color: $color-gray;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    &--active {
+      color: $color-white;
+    }
+  }
+}

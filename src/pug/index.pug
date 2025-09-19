@@ -1,0 +1,36 @@
+doctype html
+html(lang="ja")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title マナログ
+    link(rel="stylesheet" href="style.css")
+  body
+    //- ヘッダー
+    .p-header
+      .p-header__title
+        | Manalog
+      .p-header__icon
+        img(src="../assets/images/mana-icon.png", alt="ユーザーアイコン")
+    main 
+      //- 各画面
+      include pages/timer.pug
+      include pages/progress.pug
+      include pages/roadmap.pug
+
+      //- ナビゲーション
+      nav.tabs
+        button.tabs__tab(data-tab="timer")
+          img.tabs__icon(src="assets/images/icon-5.png", alt="タイマーアイコン")
+          span タイマー
+        button.tabs__tab(data-tab="progress")
+          img.tabs__icon(src="assets/images/icon-6.png", alt="進捗アイコン")
+          span 進捗
+        button.tabs__tab(data-tab="roadmap")
+          img.tabs__icon(src="assets/images/icon-7.png", alt="ロードマップアイコン")
+          span ロードマップ
+
+
+      script(type="module" src="script/main.js")
+
+

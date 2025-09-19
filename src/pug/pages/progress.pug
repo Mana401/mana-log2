@@ -1,0 +1,71 @@
+.progress-container.tab-content.tab-progress(data-tab-content="progress")
+  .progress-container__section
+    .progress-container__title 今週の目標達成度
+    .progress-container__achievement
+      span 75%
+    .progress-container__details
+      span 15時間 / 20時間
+      .progress-container__bar
+        .progress-container__bar-fill(style='width: 75%;')
+          span 75%
+
+  .progress-container__section.progress-container__section--grid
+    .progress-container__card
+      .progress-container__card-icon
+        //- カレンダーアイコン
+      .progress-container__card-title 今日の学習時間
+      .progress-container__card-value 2.5時間
+    .progress-container__card
+      .progress-container__card-icon
+        //- 時計アイコン
+      .progress-container__card-title 累計学習時間
+      .progress-container__card-value 127時間
+
+  .progress-container__section
+    .progress-container__title 科目別学習時間
+    .progress-container__chart
+      .progress-container__chart-circle
+        span 15h
+        span 合計
+    .progress-container__list
+      ul
+        li.progress-container__list-item
+          .progress-container__list-item-color(style='background-color: #e89dc9;')
+          .progress-container__list-item-subject 簿記3級
+          .progress-container__list-item-hours 8時間
+          .progress-container__list-item-percentage 53%
+        li.progress-container__list-item
+          .progress-container__list-item-color(style='background-color: #4CAF50;')
+          .progress-container__list-item-subject 基本情報技術者試験
+          .progress-container__list-item-hours 5時間
+          .progress-container__list-item-percentage 33%
+        li.progress-container__list-item
+          .progress-container__list-item-color(style='background-color: #FFC107;')
+          .progress-container__list-item-subject FP3級
+          .progress-container__list-item-hours 2時間
+          .progress-container__list-item-percentage 13%
+
+  .progress-container__section
+    .progress-container__title 今週の学習記録
+    .progress-container__days
+      .progress-container__day
+        span 月
+        .progress-container__day-circle 2
+      .progress-container__day
+        span 火
+        .progress-container__day-circle 3
+      .progress-container__day
+        span 水
+        .progress-container__day-circle 4
+      .progress-container__day
+        span 木
+        .progress-container__day-circle 3
+      .progress-container__day
+        span 金
+        .progress-container__day-circle 3
+      .progress-container__day
+        span 土
+        .progress-container__day-circle 0
+      .progress-container__day
+        span 日
+        .progress-container__day-circle 0

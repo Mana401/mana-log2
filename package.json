@@ -1,0 +1,25 @@
+{
+  "name": "mana-log2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:pug": "pug src/pug/index.pug --out dist --watch",
+  "dev:sass": "sass src/scss/style.scss dist/style.css --watch",
+  "dev:serve": "http-server dist -c-1 -o",
+  "dev:js": "cp -R ./src/script/* ./dist/script/",
+  "dev:assets": "cp -R ./src/assets ./dist/",
+  "dev": "npm-run-all --parallel dev:pug dev:sass dev:js dev:assets dev:serve",
+  "build": "pug src/pug/index.pug --out dist && sass src/scss/style.scss dist/style.css && cp -r src/script dist/ && cp -r src/assets dist/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "npm-run-all": "^4.1.5",
+    "pug-cli": "^1.0.0-alpha6",
+    "sass": "^1.92.1"
+  }
+}

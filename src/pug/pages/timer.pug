@@ -1,0 +1,43 @@
+.timer-container.tab-content.tab-timer.active(data-tab-content="timer")
+  .timer-container__subject
+    .timer-container__subject-text
+      | 資格を選択
+    .timer-container__subject-dropdown
+      .timer-container__subject-dropdown-text
+        | 資格を選択
+      .timer-container__subject-dropdown-icon
+        img(src="assets/images/icon-1.png", alt="")
+  .timer-container__goal
+    label(for="goal-minutes") 目標時間（分）
+    input#goal-minutes(type="number" min="1" value="30" style="width:60px;")
+    span 分
+  .timer-container__timer
+    .p-timer
+      .p-timer__gauge
+      .p-timer__time 00:00:00
+    .p-timer__focus
+      | 集中タイム
+  .timer-container__buttons
+    .p-button-start
+      .p-button-start__icon
+        img(src="assets/images/icon-2.png", alt="開始アイコン")
+      .p-button-start__text
+        | 開始
+    .p-button-wrapper
+      .p-button-pause
+        .p-button-pause__icon
+          img(src="assets/images/icon-3.png", alt="一時停止アイコン")
+        .p-button-pause__text
+          | 一時停止
+      .p-button-stop
+        .p-button-stop__icon
+          img(src="assets/images/icon-4.png", alt="停止アイコン")
+        .p-button-stop__text
+          | 停止
+  .timer-container__study-time
+    .timer-container__study-time-text
+      | 今日の学習時間
+    .timer-container__study-time-value
+  .timer-container__time-list-title
+    | 学習履歴
+  .timer-container__time-list
